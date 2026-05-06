@@ -205,3 +205,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Personal files - not for public repo
+*INTERVIEW*.md
+*PREP*.md
+*RESUME*.md
+*STORY*.md
+BLOCKERS.md
+NEXT_STEPS.md
+PROJECT_TRACKER.md
+IMPLEMENTATION_PLAN.md
+WORKBOARD_*.md
+DASHBOARD_*.md
+ENGINEERING_*.md
+GHX_*.md
+*Resume*.txt
+*resume*.py
